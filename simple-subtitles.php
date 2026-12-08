@@ -8,7 +8,7 @@
  * Domain Path: /languages
  * Author: Linchpin
  * Author URI: http://linchpin.com/?utm_source=simple-subtitles&utm_medium=plugin-admin-page&utm_campaign=wp-plugin
- * Tested up to: 5.8.1
+ * Tested up to: 7.2
  * Requires PHP: 7.1
  * License: GPLv2
  */
